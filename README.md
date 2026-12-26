@@ -2,10 +2,10 @@
 
 # Ganesh Pavan Kartikeya Bharadwaj Kolluri (Karthik Kolluri)
 
-**PhD Researcher @ University of Essex | AI Engineer (NLP) @ Hivedome**<br>
+**PhD Researcher, University of Essex · AI Engineer (NLP), Hivedome Ltd.**<br>
 *Efficient Speech & Audio AI · Multimodal LLMs · Applied AI Systems*
 
-[![Website](https://img.shields.io/badge/Website-0F766E?style=flat&logo=githubpages&logoColor=white)](https://karthikbharadhwajkb.github.io/)
+[![Website](https://img.shields.io/badge/Website-0F766E?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjEyIiByeD0iNC41IiByeT0iMTAiLz48cGF0aCBkPSJNMiAxMmgyMCIvPjwvc3ZnPg%3D%3D)](https://karthikbharadhwajkb.github.io/)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=mIv1JY0AAAAJ&hl=en)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDEgMSAwLTQuMTI1IDIuMDYyIDIuMDYyIDAgMCAxIDAgNC4xMjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D)](https://www.linkedin.com/in/karthik-bharadhwaj-1998kb/)
 [![Semantic Scholar](https://img.shields.io/badge/Semantic_Scholar-1857B6?style=flat&logo=semanticscholar&logoColor=white)](https://www.semanticscholar.org/author/Ganesh-Pavan-Kartikeya-Bharadwaj-Kolluri/2426796570)
@@ -19,56 +19,42 @@ I research how to make speech and audio language models more efficient while und
 
 Alongside my PhD, I develop applied AI systems involving retrieval-augmented generation (RAG), LLM agents, and tool-integrated workflows. Previously, at Eidosmedia, I worked on domain-adapted language models and production machine learning systems for digital publishing.
 
-## Featured work
-
-| Project | What it demonstrates | Links |
-| :--- | :--- | :--- |
-| [**CARD**](https://github.com/karthikbharadhwajKB/CARD) | Novel research and model design: encoder-free audio captioning through cross-component distillation, with released models and a working demo | [Code](https://github.com/karthikbharadhwajKB/CARD) · [Models](https://huggingface.co/collections/KarthikKB1998/card-encoder-free-audio-captioning-ieee-slt-2026-6aab0d5d46f574fd376ff1d7) · [Demo](https://huggingface.co/spaces/KarthikKB1998/CARD-Audio-Captioning) |
-| [**SpeechLLM-Pruning-Fairness**](https://github.com/karthikbharadhwajKB/SpeechLLM-Pruning-Fairness) | Rigorous evaluation and responsible compression: encoder pruning, projector retraining, and per-group evaluation on Fair-Speech and Common Voice | [Code](https://github.com/karthikbharadhwajKB/SpeechLLM-Pruning-Fairness) · [Paper](https://arxiv.org/abs/2609.38106) |
-| [**Agents**](https://github.com/karthikbharadhwajKB/Agents) | Practical LLM agents and integrations on the OpenAI Agents SDK: Gmail, Notion, YouTube, and an MCP server | [Code](https://github.com/karthikbharadhwajKB/Agents) |
-
 ## Publications
 
-### CARD: Cross-component Audio Representation Distillation for Encoder-Free Audio Captioning
-*IEEE SLT 2026 · Accepted* · **G. P. K. B. Kolluri**, Y. Zhang, M. Kampouridis, R. Shekhar
+**CARD: Cross-component Audio Representation Distillation for Encoder-Free Audio Captioning**<br>
+**G. P. K. B. Kolluri**, Y. Zhang, M. Kampouridis, R. Shekhar. *IEEE Spoken Language Technology Workshop (SLT)*, Palermo, 2026.<br>
+A 13.2M-parameter projector replaces the audio encoder at inference. CIDEr-D improves over LLM-only distillation by 11.9 points on AudioCaps and 5.0 on Clotho.<br>
+[Paper](https://arxiv.org/abs/2607.04619) · [Project page](https://karthikbharadhwajkb.github.io/CARD/) · [Code](https://github.com/karthikbharadhwajKB/CARD) · [Models](https://huggingface.co/collections/KarthikKB1998/card-encoder-free-audio-captioning-ieee-slt-2026-6aab0d5d46f574fd376ff1d7) · [Demo](https://huggingface.co/spaces/KarthikKB1998/CARD-Audio-Captioning) · [Poster](https://github.com/karthikbharadhwajKB/CARD-SLT2026-poster/blob/main/poster.pdf)
 
-Encoder-free audio captioning through cross-component knowledge distillation.<br>
-**Key result:** a 13.2M-parameter projector replaces the audio encoder at inference and improves CIDEr-D by 11.9 points over an LLM-only distillation baseline on AudioCaps (+5.0 on Clotho).<br>
-[Paper](https://arxiv.org/abs/2607.04619) · [Code](https://github.com/karthikbharadhwajKB/CARD) · [Models](https://huggingface.co/collections/KarthikKB1998/card-encoder-free-audio-captioning-ieee-slt-2026-6aab0d5d46f574fd376ff1d7) · [Demo](https://huggingface.co/spaces/KarthikKB1998/CARD-Audio-Captioning) · [Poster](https://github.com/karthikbharadhwajKB/CARD-SLT2026-poster/blob/main/poster.pdf)
+**Pruning for Efficiency, Paying in Fairness: Demographic Disparities in Pruned Speech-LLMs**<br>
+**G. P. K. B. Kolluri**, M. Kampouridis, R. Shekhar. *IMPACT-SPEECH Workshop at EMNLP*, Budapest, 2026, pp. 67–80. Oral presentation.<br>
+On Fair-Speech, pruning the audio encoder widens the gap between the best- and worst-performing speaker groups, and average word error rate (WER) can hide it. On Common Voice, accent gaps persist but do not clearly widen.<br>
+[Paper](https://aclanthology.org/2026.impactspeech-1.7/) · [arXiv](https://arxiv.org/abs/2609.38106) · [Code](https://github.com/karthikbharadhwajKB/SpeechLLM-Pruning-Fairness)
 
-### Pruning for Efficiency, Paying in Fairness: Demographic Disparities in Pruned Speech-LLMs
-*IMPACT-SPEECH Workshop @ EMNLP 2026 · Accepted (oral)* · **G. P. K. B. Kolluri**, M. Kampouridis, R. Shekhar
-
-Per-group evaluation of audio-encoder pruning in SLAM-ASR on Fair-Speech and Common Voice.<br>
-**Key result:** pruning does not affect all demographic groups equally. The gap between the best- and worst-performing groups widens, and aggregate WER can hide it; LoRA adaptation helps every group but benefits the best-performing groups most.<br>
-[Paper](https://arxiv.org/abs/2609.38106) · [Code](https://github.com/karthikbharadhwajKB/SpeechLLM-Pruning-Fairness)
-
-### On the Role of Encoder Depth: Pruning Whisper and LoRA Fine-Tuning in SLAM-ASR
-*SPEAKABLE Workshop @ LREC 2026 · Published* · **G. P. K. B. Kolluri**, M. Kampouridis, R. Shekhar
-
-Layer pruning of the Whisper encoder in SLAM-ASR across three model sizes and three languages.<br>
-**Key result:** pruning two encoder layers costs only 2–4% WER, and adding LoRA adaptation outperforms the unpruned baseline while cutting total parameters by 7–14%.<br>
-[ACL Anthology](https://aclanthology.org/2026.speakable-1.20/) · [arXiv](https://arxiv.org/abs/2603.27981) · [Code](https://github.com/karthikbharadhwajKB/SLAM-ASR-Encoder-Pruning-LoRA)
+**On the Role of Encoder Depth: Pruning Whisper and LoRA Fine-Tuning in SLAM-ASR**<br>
+**G. P. K. B. Kolluri**, M. Kampouridis, R. Shekhar. *SPEAKABLE Workshop at LREC*, Palma, 2026, pp. 183–193.<br>
+Pruning two Whisper encoder layers degrades WER by only 2–4%. Combined with LoRA adaptation, the pruned model outperforms the unpruned baseline with 7–14% fewer parameters.<br>
+[Paper](https://aclanthology.org/2026.speakable-1.20/) · [arXiv](https://arxiv.org/abs/2603.27981) · [Code](https://github.com/karthikbharadhwajKB/SLAM-ASR-Encoder-Pruning-LoRA)
 
 ## Industry experience
 
-**ASK ITAS | Hivedome Ltd. | 2025–present**<br>
-Developing an AI assistant for ITAS, a commodity trading and risk management platform, through a Knowledge Transfer Partnership with the University of Essex. The initial release focuses on knowledge-base question answering with source references. An agentic architecture supporting tool-driven Data Portal queries and clarification workflows is under development.<br>
+**AI Engineer (NLP)** · Hivedome Ltd. · 2025–present<br>
+Developing ASK ITAS, an AI assistant for ITAS, a commodity trading and risk management platform, through a Knowledge Transfer Partnership with the University of Essex. The initial release focuses on knowledge-base question answering with source references. An agentic architecture supporting tool-driven Data Portal queries and clarification workflows is under development.<br>
 *LLM Agents · RAG · Tool Calling · AWS*
 
-**Machine Learning Engineer | Eidosmedia, Milan | 2022–2025**
+**Machine Learning Engineer** · Eidosmedia, Milan · 2022–2025
 - Retrieval-augmented question answering for news publishers, with answers drawn from a large newspaper archive and citations to the source articles.
 - Domain-adapted language models for the publishing industry, with training and deployment pipelines on AWS.
 - Autonomous newspaper pagination: a reinforcement learning system that places articles on a page from an editorial plan. It began as my MSc thesis and went into production.
 
 *RAG · Semantic Search · LangChain · Reinforcement Learning · AWS*
 
-## Additional repositories
+## Software
 
 | Repository | Description |
 | :--- | :--- |
-| [**SLAM-ASR-Encoder-Pruning-LoRA**](https://github.com/karthikbharadhwajKB/SLAM-ASR-Encoder-Pruning-LoRA) | Whisper encoder pruning and LoRA recovery in SLAM-ASR (SPEAKABLE, LREC 2026) |
 | [**PaperReady**](https://github.com/karthikbharadhwajKB/PaperReady) | Web app that cleans LaTeX projects for arXiv and checks ACL papers with aclpubcheck |
+| [**Agents**](https://github.com/karthikbharadhwajKB/Agents) | LLM agents built on the OpenAI Agents SDK, with Gmail, Notion, YouTube, and an MCP server |
 | [**Langchain_OpenSearch_Hybrid_search**](https://github.com/karthikbharadhwajKB/Langchain_OpenSearch_Hybrid_search) | Hybrid (keyword and vector) and full-text search for LangChain's OpenSearch vector store |
 | [**Audio-LLMs**](https://github.com/karthikbharadhwajKB/Audio-LLMs) | Prototype ASR model that connects a Whisper encoder to an LLM |
 
