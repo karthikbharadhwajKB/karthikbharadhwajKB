@@ -34,7 +34,7 @@ Alongside my PhD, I develop applied AI systems involving retrieval-augmented gen
 
 Encoder-free audio captioning through cross-component knowledge distillation.<br>
 **Key result:** a 13.2M-parameter projector replaces the audio encoder at inference and improves CIDEr-D by 11.9 points over an LLM-only distillation baseline on AudioCaps (+5.0 on Clotho).<br>
-[Paper](https://arxiv.org/abs/2607.04619) · [Code](https://github.com/karthikbharadhwajKB/CARD) · [Models](https://huggingface.co/collections/KarthikKB1998/card-encoder-free-audio-captioning-ieee-slt-2026-6aab0d5d46f574fd376ff1d7) · [Demo](https://huggingface.co/spaces/KarthikKB1998/CARD-Audio-Captioning)
+[Paper](https://arxiv.org/abs/2607.04619) · [Code](https://github.com/karthikbharadhwajKB/CARD) · [Models](https://huggingface.co/collections/KarthikKB1998/card-encoder-free-audio-captioning-ieee-slt-2026-6aab0d5d46f574fd376ff1d7) · [Demo](https://huggingface.co/spaces/KarthikKB1998/CARD-Audio-Captioning) · [Poster](https://github.com/karthikbharadhwajKB/CARD-SLT2026-poster/blob/main/poster.pdf)
 
 ### Pruning for Efficiency, Paying in Fairness: Demographic Disparities in Pruned Speech-LLMs
 *IMPACT-SPEECH Workshop @ EMNLP 2026 · Accepted (oral)* · **G. P. K. B. Kolluri**, M. Kampouridis, R. Shekhar
